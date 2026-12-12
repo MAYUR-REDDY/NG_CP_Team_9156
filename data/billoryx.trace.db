@@ -1,0 +1,9 @@
+2026-12-11 21:17:39.070839+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SELECT FORMATDATETIME(created_at,'yyyy-MM') AS [*]month,COUNT(DISTINCT customer_id) AS customers FROM subscriptions WHERE business_id=? GROUP BY FORMATDATETIME(created_at,'yyyy-MM') ORDER BY month"; expected "identifier"; SQL statement:
+SELECT FORMATDATETIME(created_at,'yyyy-MM') AS month,COUNT(DISTINCT customer_id) AS customers FROM subscriptions WHERE business_id=? GROUP BY FORMATDATETIME(created_at,'yyyy-MM') ORDER BY month [42001-232]
+2026-12-11 21:20:15.740241+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SELECT FORMATDATETIME(created_at,'yyyy-MM') AS [*]month,COUNT(DISTINCT customer_id) AS customers FROM subscriptions WHERE business_id=? GROUP BY FORMATDATETIME(created_at,'yyyy-MM') ORDER BY month"; expected "identifier"; SQL statement:
+SELECT FORMATDATETIME(created_at,'yyyy-MM') AS month,COUNT(DISTINCT customer_id) AS customers FROM subscriptions WHERE business_id=? GROUP BY FORMATDATETIME(created_at,'yyyy-MM') ORDER BY month [42001-232]
+2026-12-11 21:27:21.245360+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SELECT FORMATDATETIME(created_at,'yyyy-MM') AS [*]month,COUNT(DISTINCT customer_id) AS customers FROM subscriptions WHERE business_id=? GROUP BY FORMATDATETIME(created_at,'yyyy-MM') ORDER BY month"; expected "identifier"; SQL statement:
+SELECT FORMATDATETIME(created_at,'yyyy-MM') AS month,COUNT(DISTINCT customer_id) AS customers FROM subscriptions WHERE business_id=? GROUP BY FORMATDATETIME(created_at,'yyyy-MM') ORDER BY month [42001-232]
